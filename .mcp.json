@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "uplonic": {
+      "type": "http",
+      "url": "https://api.uplonic.com/mcp"
+    }
+  }
+}

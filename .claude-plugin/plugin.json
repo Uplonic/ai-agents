@@ -1,0 +1,23 @@
+{
+  "name": "uplonic",
+  "displayName": "Uplonic AI agents",
+  "version": "1.6.0",
+  "description": "Six ready-made agents for Uplonic — publish, plan, analyse, answer comments, troubleshoot and manage clients across YouTube, TikTok, Instagram, Facebook, LinkedIn and more.",
+  "author": {
+    "name": "Uplonic",
+    "url": "https://uplonic.com"
+  },
+  "homepage": "https://uplonic.com/services/ai-agents",
+  "repository": "https://github.com/Uplonic/ai-agents",
+  "license": "MIT",
+  "keywords": [
+    "uplonic",
+    "social-media",
+    "scheduling",
+    "mcp",
+    "youtube",
+    "tiktok",
+    "instagram",
+    "agents"
+  ]
+}

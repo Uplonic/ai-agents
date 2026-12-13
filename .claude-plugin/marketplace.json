@@ -1,0 +1,16 @@
+{
+  "name": "uplonic",
+  "owner": {
+    "name": "Uplonic",
+    "url": "https://uplonic.com"
+  },
+  "description": "Uplonic for Claude Code: the Uplonic MCP server and six ready-made social media agents.",
+  "plugins": [
+    {
+      "name": "uplonic",
+      "source": "./",
+      "version": "1.6.0",
+      "description": "Uplonic MCP server + six ready-made social media agents."
+    }
+  ]
+}
