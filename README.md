@@ -1,5 +1,7 @@
 # Uplonic AI agents
 
+<a href="https://www.claudeai.directory/launches/uplonic" target="_blank" rel="noopener"><img src="https://www.claudeai.directory/badge/uplonic?theme=dark" alt="Uplonic - Listed on Claude AI Directory" width="220" height="54" /></a>
+
 Ready-made AI agents for [Uplonic](https://uplonic.com) — the social media workspace that schedules and publishes videos and posts to YouTube, TikTok, Instagram, Facebook, LinkedIn, Threads, Pinterest and Bluesky.
 
 Connect Claude, ChatGPT, Cursor or your own agent to the Uplonic MCP server, pick an agent, and ask in plain words. No prompt engineering needed.
